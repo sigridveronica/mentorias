@@ -38,6 +38,8 @@ p{margin:0}
   display:flex;flex-direction:column;gap:2px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 .price b{font-family:var(--display);font-weight:900;font-size:1.5rem;line-height:1;font-variant-numeric:tabular-nums}
 .price span{font-size:.8rem;color:var(--muted)}
+.price s{font-family:var(--display);font-weight:800;font-size:1rem;color:var(--muted);text-decoration-color:#D64545;text-decoration-thickness:2px;margin-right:6px}
+.price .row{display:flex;align-items:baseline}
 .lead{font-size:1.08rem;color:var(--muted);max-width:60ch}
 .cta{display:flex;flex-direction:column;gap:10px}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:var(--green);color:var(--on-green);
@@ -93,14 +95,14 @@ footer .sig{font-family:var(--display);font-weight:900;font-size:1.3rem}
     <h1>Ordena tu dinero en 30&nbsp;minutos, conmigo</h1>
     <div class="photo">
       <img src="sisi.jpg" alt="Sisi, de @sisiinvests, sonriendo en la montaña al atardecer con la mochila">
-      <div class="price"><b>70 €</b><span>30 min · videollamada</span></div>
+      <div class="price"><div class="row"><s>120 €</s><b>70 €</b></div><span>30 min · videollamada</span></div>
     </div>
     <p class="lead">Una videollamada en español para ver tu caso: cuánto entra, a dónde se va, y cómo empezar a ahorrar e invertir con un plan que entiendas. Sin rollos y sin venderte nada.</p>
     <div class="cta">
       <a class="btn" href="https://ig.me/m/sisiinvests" target="_blank" rel="noopener">Reservar por mensaje en Instagram</a>
       <p class="note">Escríbeme la palabra <span class="word" id="word">MENTORÍA</span>
         <button class="copy" id="copy" type="button">Copiar</button></p>
-      <p class="spots">Precio de lanzamiento para las 10 primeras personas.</p>
+      <p class="spots">Precio de lanzamiento para las 10 primeras personas. Después, 120 €.</p>
     </div>
   </header>
 
